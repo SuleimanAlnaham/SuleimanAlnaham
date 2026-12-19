@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Suleiman Alnaham</h1>
+<h3 align="center">Polyglot Developer • Systems • Web • Scripting</h3>
 
-<!--
-**SuleimanAlnaham/SuleimanAlnaham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Rust+%7C+C+%7C+C%23+Enthusiast;I+build+fast%2C+clean+software" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🔭 Building high-performance, modern applications
+- 🌱 Mastering systems programming with **Rust** and **C**
+- ⚡ Experienced in **C#**, **Python**, **JavaScript/TypeScript**, and **ExtendScript**
+- 🎨 Passionate about clean UI with **HTML & CSS**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,rust,c,python,js,ts,html,css&perline=8" />
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
