@@ -11,7 +11,7 @@
 
 - 🔭 Building high-performance, modern applications
 - 🌱 Mastering systems programming with **Rust** and **C**
-- ⚡ Experienced in **C#**, **Python**, **JavaScript/TypeScript**, and **ExtendScript**
+- ⚡ Experienced in **C#**, **Python**, **JavaScript/TypeScript**, **C**, and **ExtendScript**
 - 🎨 Passionate about clean UI with **HTML & CSS**
 
 ---
@@ -20,6 +20,15 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,rust,c,python,js,ts,html,css&perline=8" />
+</p>
+
+---
+
+## 🌍 Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/English-Fluent-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Arabic-Native-2EA043?style=for-the-badge" />
 </p>
 
 ---
@@ -38,18 +47,13 @@
 
 ### ⭐ Featured Project: QuickPick
 
-My largest project, built with **10,000+ commits**.
+My most recent project.
 
 [View on GitHub](https://github.com/SuleimanAlnaham/QuickPick)
 
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SuleimanAlnaham&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuleimanAlnaham&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SuleimanAlnaham&theme=tokyonight&hide_border=true" />
