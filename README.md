@@ -16,6 +16,18 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,rust,c,python,js,ts,html,css&perline=8" />
 </p>
+## 🚀 Projects
+
+| Status | Count |
+|--------|-------|
+| ✅ Completed | 10 |
+| 🔨 In Development | 15 |
+| 🏁 Almost Done | 5 |
+
+### ⭐ Featured Project: QuickPick
+Short description of what QuickPick does, the tech used, and a link.
+
+[View on GitHub](https://github.com/SuleimanAlnaham/QuickPick)
 
 ## 📊 GitHub Stats
 
